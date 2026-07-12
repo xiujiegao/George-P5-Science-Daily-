@@ -1,0 +1,18 @@
+{
+  "name": "P5 Science Field Ops",
+  "short_name": "Science Ops",
+  "description": "One-week Primary 5 Science practice using provided exam-paper images.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#07110e",
+  "theme_color": "#07110e",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
